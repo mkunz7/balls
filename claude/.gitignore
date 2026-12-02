@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+.tools/
+.balls/
+.codegraph/
+sample/
+.claude/settings.local.json
